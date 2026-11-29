@@ -9,3 +9,4 @@ tmp/nanoc/
 # Crash Log
 crash.log
 .DS_Store
+.~lock.doorback.html#
